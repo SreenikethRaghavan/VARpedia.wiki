@@ -70,25 +70,33 @@ This time, I didn't commit to an overall theme or design I just thumbnailed vari
 
 First, I googled kid friendly interfaces. I had skipped the research stage before and it had walked me into a corner. However googling "child" and "kid" mostly just lead to pictures of actual children. This gave me an idea however, having characters as the way to link the scenes together. It would be an easy way to work in themes of discovery and learning as well, as the characters could be depicted doing related activities.
 
-<div align="center"><img src="https://i.imgur.com/MkGyzhF.png" alt="People design" width="200"></div>
+<div align="center"><img src="https://i.imgur.com/MkGyzhF.png" alt="People design" width="300"></div>
 <p align="center"><sup>Figure 8: Character Based Design Thumbnail</sup></p>
 
 This design was too hard to pull off though.  
 
 Taking another approach, I thought about designs I had seen and liked, games I had enjoyed as a kid. I liked playing RuneScape and Baggin' The Dragon when I was a kid, so I thought of having some castle scene in the background.
 
-<div align="center"><img src="https://i.imgur.com/BZwRbIe.png" alt="Castle design" width="200"></div>
+<div align="center"><img src="https://i.imgur.com/BZwRbIe.png" alt="Castle design" width="300"></div>
 <p align="center"><sup>Figure 8: Castle Design Thumbnail</sup></p>
 
 I also thought about GUI designs that I like now and games that are currently popular. One that stood out in my memory was JackBox Party's Tee K.O. 
 
-<div align="center"><img src="https://i.ytimg.com/vi/QZ54vP5_nf0/maxresdefault.jpg" alt="Tee K.O Screenshot" width="200"></div>
+<div align="center"><img src="https://i.ytimg.com/vi/QZ54vP5_nf0/maxresdefault.jpg" alt="Tee K.O Screenshot" width="300"></div>
 <p align="center"><sup>Figure 9: Tee K.O Screenshot (src: https://www.youtube.com/watch?v=QZ54vP5_nf0)</sup></p>
+
+<div align="center"><img src="https://i.imgur.com/WvLbD5v.png" alt="Tee K.O Thumbnail" width="300"></div>
+<p align="center"><sup>Figure 10: Tee K.O Inspired Thumbnail</sup></p>
 
 The bold illustrations and fast paced animations made it exciting to look at. I wasn't sure I could pull off the artstyle, especially in the timeframe I had. But I thought it was worth a shot. While mocking this up however I realised that whenever I played JackBox, as fun as it was, there was always an underlying stress. I wanted a calm learning environment for VARpedia, and this design was not going to fit that.
 
 I'd been procrastinating by playing Untitled Goose Game, and I was thinking about what made the game so *nice* to look at. The colours were easy on the eyes, and the low detail style made it fun to look at, as well as very clean. In a way, you can draw similarities between Untitled Goose Game's design and that of Breath of the Wild. Lots of clean, large shapes. Bright colours, with nature as a strong theme. I realised these aspects worked well for my purposes. Clean large shapes would make it easy to read and focus on the tasks, but bright nice colours would help to visually engage a younger audience. As well as this, both games involve exploration and adventure, aspects I wanted to bring into my design.
 
+<div align="center"><img src="https://i.imgur.com/hDojlas.png" alt="Mountain design" width="300">  <img src="https://i.imgur.com/KA3kxYk.png" alt="Lake design" width="300"></div>
+<div align="center"><img src="https://i.imgur.com/C4oKvsz.png" alt="Mountain design" width="300">  <img src="https://i.imgur.com/CuyxMBB.png" alt="Lake design" width="300"></div>
+<p align="center"><sup>Figure 11-15: Simple Graphic Design Thumbnails</sup></p>
+
+This was the design concept I decided on moving to the next stage with.
 
  
 ## Design refinement
