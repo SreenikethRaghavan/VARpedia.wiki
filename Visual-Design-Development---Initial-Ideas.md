@@ -98,8 +98,4 @@ I'd been procrastinating by playing Untitled Goose Game, and I was thinking abou
 
 This was the design concept I decided on moving to the next stage with.
 
- 
-## Design refinement
-
-![Tree design progress](https://i.imgur.com/emt8YBj.gif)
 -- Hazel
