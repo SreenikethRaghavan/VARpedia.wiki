@@ -59,14 +59,17 @@ I was aiming for a more graphic version of something like this:
 <div align="center"><img src="https://i.imgur.com/8UiOrgi.png" alt="Space design inspiration"></div>
 <p align="center"><sup>Figure 6: Space Inspiration (src: https://www.uvigo.gal/es/node/171395)</sup></p>
 
+My mockup however, ended up like this:
 
-[][][all those mock ups]
+<div align="center"><img src="https://i.imgur.com/7e6iqqd.png" alt="Space design inspiration" width="800"></div>
+<p align="center"><sup>Figure 7: Space Design Mockup</sup></p>
 
 This wasn't working. It was too dark and serious, it wasn't coming across as fun and friendly. I had committed to an idea too early and it wasn't panning out. I needed to go back to the drawing board.
 
 This time, I didn't commit to an overall theme or design I just thumbnailed various opening screens as they came to me. I tried to keep in mind my target audience. What do kids like? How do I make it fun? 
 
 First, I googled kid friendly interfaces. I had skipped the research stage before and it had walked me into a corner. However googling "child" and "kid" mostly just lead to pictures of actual children. This gave me an idea however, having characters as the way to link the scenes together. It would be an easy way to work in themes of discovery and learning as well, as the characters could be depicted doing related activities.
+
 
 This design was too hard to pull off though.  
 
