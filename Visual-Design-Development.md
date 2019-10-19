@@ -9,9 +9,11 @@ This design was simple and clean. The icons were especially popular in feedback 
 
 While Sree was working on the feel of the design (Error handling, button binding, GUI responsiveness etc [link to page talking about that]), I began working on the visual design. 
 
-### Brainstorm
+## Brainstorm
+
 It is important to consider what we want out of the design before I start designing. I decided upon some questions and brainstormed answers.
-***What do I want to improve upon from the previous?***
+
+***What do I want to improve upon from the previous prototype design?***
 - Text size, in the previous design you had to be close to the screen to read and understand what was going on.
 - Intuitive design and layout. There were are few issues with the design layout of the previous iteration. For example, it was confusing whether the arrows on the order images screen were for navigation or to order the images.
 - Obviously, make it more appropriate for our target audience.
@@ -36,9 +38,10 @@ It is important to consider what we want out of the design before I start design
 - Need to make sure it all has a purpose though, unnecessary graphics will come off as patronising. I don't want to fall into the matheletics trap of adding animations and graphics just because "Kids like it!". I hated those weird animations.
 
 
-### Initial Sketches
+## Initial Sketches
+
 I started off by making thumbnails of potential designs. Thumbnailing was useful because it allowed for easy assessment of layout, readability and impact through quick visual representations. 
 
 
-
+![Tree design progress](https://i.imgur.com/emt8YBj.gif)
 -- Hazel
