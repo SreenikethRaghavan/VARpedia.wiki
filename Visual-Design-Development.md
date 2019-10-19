@@ -45,6 +45,21 @@ I started off by making thumbnails of potential designs. Thumbnailing was useful
 
 I was originally quite set on the theme of space. VARpedia had a sci-fi sound to me, and I wanted to build a visual narrative around this. Space also provided easy iconography in the form of stars and planets to carry through the scenes.
 
+<div align="center"><img src="https://i.imgur.com/QUtsLjL.png" alt="Space Design Main Menu Thumbnail"  width="200">  <img src="https://i.imgur.com/gmQ3JVa.png" alt="Space Design View Scene Thumbnail" width="200"></div>
+<p align="center"><sup>Figure 2 & 3: Space Design Thumbnails</sup></p>
+
+I also had ideas on how to incorporate animations and transitions into the design:
+
+<div align="center"><img src="https://i.imgur.com/ovUUPTm.png" alt="Space Design Load Transistion Thumbnail" width="200">  <img src="https://i.imgur.com/60r4MBm.png" alt="Space Design Title Transition Animation idea" width="200"></div>
+<p align="center"><sup>Figure 4 & 5: Space Design Animation Ideas</sup></p>
+
+I wanted to have the screen pan down on load, initially showing only stars and then panning down to show the planet and the menu screen. I also wanted to animate the title changing to change between different menus. Next step was mocking up in photoshop.
+
+I was aiming for a more graphic version of something like this:
+<div align="center"><img src="https://i.imgur.com/8UiOrgi.png" alt="Space design inspiration"></div>
+<p align="center"><sup>Figure 6: Space Inspiration (src: https://www.uvigo.gal/es/node/171395)</sup></p>
+
+
 [][][all those mock ups]
 
 This wasn't working. It was too dark and serious, it wasn't coming across as fun and friendly. I had committed to an idea too early and it wasn't panning out. I needed to go back to the drawing board.
@@ -61,7 +76,7 @@ I also thought about GUI designs that I like now and games that are currently po
 
 I'd been procrastinating by playing Untitled Goose Game, and I was thinking about what made the game so *nice* to look at. The colours were easy on the eyes, and the low detail style made it fun to look at, as well as very clean. In a way, you can draw similarities between Untitled Goose Game's design and that of Breath of the Wild. Lots of clean, large shapes. Bright colours, with nature as a strong theme. I realised these aspects worked well for my purposes. Clean large shapes would make it easy to read and focus on the tasks, but bright nice colours would help to visually engage a younger audience. As well as this, both games involve exploration and adventure, aspects I wanted to bring into my design.
  
-
+## Design refinement
 
 ![Tree design progress](https://i.imgur.com/emt8YBj.gif)
 -- Hazel
