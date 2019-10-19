@@ -17,8 +17,8 @@ NoahJade | Hazel
 [How to use VARpedia](./How-to-use-application)
 <br>Development
 <br>-----Visual Design
-<br>[---------Initial Designs](https://github.com/SreenikethRaghavan/SE206-A3/wiki/Visual-Design-Development-%7C-Initial-Ideas)
-<br>[---------Further Refinement](https://github.com/SreenikethRaghavan/SE206-A3/wiki/Visual-Design-Development--%7C-Refinement)
+<br>[---------Initial Designs](./Visual-Design-Development-%7C-Initial-Ideas)
+<br>[---------Further Refinement](./Visual-Design-Development--%7C-Refinement)
 <br>-----Feature Design
 <br>---------Quiz
 <br>-----Code Changes
