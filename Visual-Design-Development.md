@@ -3,7 +3,8 @@
 We decided to go with Sree's assignment 2 as our base as it had more of the functionality we wanted for the final project, as well as a much, much nicer file structure.
 Because of this this was the base visual design we had to work with:
 
-![Old Designs](https://i.imgur.com/RY3TDS7.png)
+<div align="center"><img src="https://i.imgur.com/RY3TDS7.png" alt="Old Designs" width="800"></div>
+<p align="center"><sup>Figure 1: Previous Prototype Design</sup></p>
 
 This design was simple and clean. The icons were especially popular in feedback sessions. However, it is very business like, and as our target audience is children there was need for a quite intensive redesign.
 
