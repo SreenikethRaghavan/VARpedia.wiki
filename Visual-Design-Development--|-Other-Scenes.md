@@ -28,7 +28,7 @@ I think this design works well because the trees frame the scene to give visual 
 
 I wanted a different background in the games section to emphasize that this is a large world and this is a different part of it. As I had referenced the mountain in the previous background, I wanted to incorporate the lake into this one to tie the world together. The trees being repeated in every background also helped to make the whole thing cohesive.
 
-<div align="center"><img src="https://i.imgur.com/MymnnhT.gifv" alt="Original Mountain Sketch" width="800"></div>
+<div align="center"><img src="https://i.imgur.com/MymnnhT.gif" alt="Original Mountain Sketch" width="800"></div>
 <br>
 
 -- Hazel
