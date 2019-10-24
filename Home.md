@@ -21,5 +21,7 @@ NoahJade | Hazel
 <br>[---------Further Refinement](./Visual-Design-Development--%7C-Refinement)
 <br>-----Feature Design
 <br>---------Quiz
+<br>---------Leveling System
+<br>---------Memory Game
 <br>-----Code Changes
 
